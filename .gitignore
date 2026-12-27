@@ -1,0 +1,26 @@
+# === 本地运行数据与密钥（严禁提交） ===
+data/
+.tmp-*/
+**/.master.key
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+*.dmp
+.env
+.env.*
+!.env.example
+
+# === 依赖与构建产物 ===
+node_modules/
+dist/
+release/
+build-resources/
+*.exe
+*.blockmap
+*.msi
+
+# === 工作区内部记录、备份与调试截图 ===
+.workbuddy/
+*.miora
+preview-*.png
